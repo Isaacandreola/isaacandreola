@@ -11,9 +11,9 @@ com dados de produção.
 
 ### Com o que eu trabalho
 
-**Linguagens** — TypeScript · JavaScript · SQL
+**Linguagens** — TypeScript · JavaScript · Python · SQL
 
-**IA / LLM** — Agentes com tool use · function calling · MCP (Model Context Protocol) ·
+**IA / LLM** — RAG e busca semântica · Agentes com tool use · function calling · MCP (Model Context Protocol) ·
 multi-provedor (Anthropic Claude, Google Gemini) · structured output · streaming de tokens ·
 guardrails e políticas de permissão · avaliação (eval) e métricas de qualidade · controle de
 custo de inferência · prompt & context engineering
@@ -52,6 +52,12 @@ confiar no formato.
 de LLM: mede accuracy, recall por classe e confusão — e **falha o CI quando a qualidade cai**.
 Responde à pergunta que separa demo de produção: *como você sabe que seu sistema de IA funciona?*
 `TypeScript` · `Bun` · `eval gate em CI`
+
+🔍 **[RAG from scratch](https://github.com/Isaacandreola/rag-from-scratch)** — RAG com o retrieval
+escrito à mão: **BM25 com índice invertido, IDF, normalização por tamanho e stemming**, em Python
+puro. Um RAG é julgado pelo que recupera — e não se melhora o que se trata como caixa-preta. As
+respostas citam a fonte, e o sistema **admite quando não sabe**.
+`Python` · `stdlib pura` · `pytest` · `mypy strict`
 
 ---
 
