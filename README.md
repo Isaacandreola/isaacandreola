@@ -1,4 +1,4 @@
-# Olá, eu sou o Isaac Andreola 👋
+# Olá, eu sou o Isaac Andreola 
 
 **Engenheiro de IA** — construo sistemas com LLM que rodam em produção: agentes com tool use que
 leem e escrevem em bancos de dados reais, com as proteções que tornam isso seguro.
