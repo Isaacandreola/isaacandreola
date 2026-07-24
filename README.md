@@ -11,14 +11,26 @@ com dados de produção.
 
 ### Com o que eu trabalho
 
-**IA / LLM** — Agentes · tool use · multi-provedor (Claude, Gemini) · MCP · prompt & context
-engineering · eval & guardrails
+**Linguagens** — TypeScript · JavaScript · SQL
 
-**Backend** — TypeScript · Node.js · Bun · PostgreSQL (Neon) · REST · webhooks
+**IA / LLM** — Agentes com tool use · function calling · MCP (Model Context Protocol) ·
+multi-provedor (Anthropic Claude, Google Gemini) · structured output · streaming de tokens ·
+guardrails e políticas de permissão · avaliação (eval) e métricas de qualidade · controle de
+custo de inferência · prompt & context engineering
 
-**Frontend** — Next.js · React
+**Backend** — Node.js · Bun · REST · webhooks · Server-Sent Events · arquitetura multi-tenant ·
+validação de schema (Zod) · integração com APIs sem SDK oficial
 
-**Infra** — Docker · Vercel · isolamento de ambientes (prod/dev DB branching) · TLS · rate limiting
+**Frontend** — Next.js (App Router) · React · CSS · UI com streaming em tempo real
+
+**Dados** — PostgreSQL · Neon (branching prod/dev) · SQLite · modelagem de schema ·
+pipelines de ingestão e deduplicação
+
+**Testes & Qualidade** — testes unitários · testes de integração · Playwright ·
+CI com GitHub Actions · TypeScript strict
+
+**Infra & Segurança** — Docker · Vercel · Git · WSL2 · isolamento de ambientes · TLS ·
+rate limiting · rotação de credenciais · princípio do menor privilégio
 
 ---
 
