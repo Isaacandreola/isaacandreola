@@ -11,6 +11,11 @@ com dados de produção.
 
 ### `isaac@github ~ $ whoami`
 
+<img src="./whoami.svg" width="594" alt="Cartão de perfil: foco em agentes com tool use, guardrails e avaliação de LLM; stack; provas; e o que não faço. Versão em texto logo abaixo." />
+
+<details>
+<summary><sub>versão em texto</sub></summary>
+
 ```yaml
 Foco:     Agentes com tool use, guardrails e avaliação de LLM
 Agora:    Sistemas multiagente e verificação de código gerado por IA
@@ -23,10 +28,17 @@ Stack:
   Frontend:   Next.js (App Router), React
   Dados:      PostgreSQL, Neon, SQLite, Zod, modelagem de schema
   Infra:      Docker, Vercel, GitHub Actions, TypeScript strict
-  Segurança:  isolamento de ambientes, TLS, rate limiting, menor privilégio
+  Segurança:  isolamento de ambiente, TLS, rate limit, menor privilégio
+
+Provas:
+  sentinel:          recusa operação insegura antes do banco · 11 testes
+  rag-from-scratch:  BM25 à mão, sem caixa-preta · 17 testes
+  llm-eval:          gate de qualidade que derruba o CI
 
 Não faço: treino de modelo, fine-tuning, CUDA, pesquisa de ML
 ```
+
+</details>
 
 ---
 
