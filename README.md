@@ -11,7 +11,7 @@ com dados de produção.
 
 ### `isaac@github ~ $ whoami`
 
-<img src="./whoami.svg" width="100%" alt="Foco: agentes com tool use, guardrails e avaliação de LLM. Stack: RAG, BM25, MCP, TypeScript, Node.js, Bun, Next.js, React, PostgreSQL, Docker. Segurança: default-deny, escopo por ferramenta, confirmação humana, kill-switch, isolamento prod/dev, rotação de credenciais, rate limit, TLS, threat modeling. Provas: sentinel, rag-from-scratch, llm-eval. Não faço treino de modelo, fine-tuning, CUDA nem pesquisa de ML." />
+<img src="./whoami.svg?v=2" width="100%" alt="Foco: agentes com tool use, guardrails e avaliação de LLM. Stack: RAG, BM25, MCP, TypeScript, Node.js, Bun, Next.js, React, PostgreSQL, Docker. Segurança: default-deny, escopo por ferramenta, confirmação humana, kill-switch, isolamento prod/dev, rotação de credenciais, rate limit, TLS, threat modeling. Provas: sentinel, rag-from-scratch, llm-eval. Não faço treino de modelo, fine-tuning, CUDA nem pesquisa de ML." />
 
 ---
 
