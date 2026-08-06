@@ -11,34 +11,7 @@ com dados de produção.
 
 ### `isaac@github ~ $ whoami`
 
-<img src="./whoami.svg" width="594" alt="Cartão de perfil: foco em agentes com tool use, guardrails e avaliação de LLM; stack; provas; e o que não faço. Versão em texto logo abaixo." />
-
-<details>
-<summary><sub>versão em texto</sub></summary>
-
-```yaml
-Foco:     Agentes com tool use, guardrails e avaliação de LLM
-Agora:    Sistemas multiagente e verificação de código gerado por IA
-Modelo:   Multi-provedor (Claude, Gemini) atrás de camada de abstração
-Local:    Brasília, Brasil (UTC-3) — 100% remoto
-
-Stack:
-  IA / LLM:   RAG, BM25, tool use, MCP, structured output, guardrails, eval
-  Backend:    TypeScript, Node.js, Bun, REST, SSE, arquitetura multi-tenant
-  Frontend:   Next.js (App Router), React
-  Dados:      PostgreSQL, Neon, SQLite, Zod, modelagem de schema
-  Infra:      Docker, Vercel, GitHub Actions, TypeScript strict
-  Segurança:  isolamento de ambiente, TLS, rate limit, menor privilégio
-
-Provas:
-  sentinel:          recusa operação insegura antes do banco · 11 testes
-  rag-from-scratch:  BM25 à mão, sem caixa-preta · 17 testes
-  llm-eval:          gate de qualidade que derruba o CI
-
-Não faço: treino de modelo, fine-tuning, CUDA, pesquisa de ML
-```
-
-</details>
+<img src="./whoami.svg" width="100%" alt="Foco: agentes com tool use, guardrails e avaliação de LLM. Stack: RAG, BM25, MCP, TypeScript, Node.js, Bun, Next.js, React, PostgreSQL, Docker. Segurança: default-deny, escopo por ferramenta, confirmação humana, kill-switch, isolamento prod/dev, rotação de credenciais, rate limit, TLS, threat modeling. Provas: sentinel, rag-from-scratch, llm-eval. Não faço treino de modelo, fine-tuning, CUDA nem pesquisa de ML." />
 
 ---
 
